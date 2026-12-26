@@ -1,0 +1,46 @@
+=== REGIONAL DISPARITY (Java vs. Outside Java) ===
+Bird's Eye Chili | Java:  45350 | Outside:  53000 | Diff:  +7650 (+16.9%) | p = 1.75e-06
+Chicken Meat     | Java:  37150 | Outside:  38950 | Diff:  +1800 ( +4.8%) | p = 0.000529
+Garlic           | Java:  39650 | Outside:  40650 | Diff:  +1000 ( +2.5%) | p = 0.13
+Rice             | Java:  15150 | Outside:  15900 | Diff:   +750 ( +5.0%) | p = 7.84e-08
+
+=== TOP 3 MOST EXPENSIVE PROVINCES (Mean IDR/kg) ===
+Bird's Eye Chili | Kalimantan Utara     | IDR  96028
+Bird's Eye Chili | Maluku Utara         | IDR  95114
+Bird's Eye Chili | Kalimantan Barat     | IDR  68709
+Chicken Meat     | Sumatera Barat       | IDR  49784
+Chicken Meat     | Nusa Tenggara Timur  | IDR  48748
+Chicken Meat     | Papua Barat          | IDR  48411
+Garlic           | Maluku Utara         | IDR  59852
+Garlic           | Papua                | IDR  58152
+Garlic           | Papua Barat          | IDR  52609
+Rice             | Kalimantan Tengah    | IDR  18713
+Rice             | Papua                | IDR  18685
+Rice             | Sumatera Barat       | IDR  18045
+
+=== POOLED VOLATILITY (CV%) ===
+Bird's Eye Chili | Outside Java | n=593 | Mean:  56186 | SD: 22723 | CV: 40.4%
+Bird's Eye Chili | Java         | n=137 | Mean:  46179 | SD: 14057 | CV: 30.4%
+Garlic           | Outside Java | n=639 | Mean:  41763 | SD:  7207 | CV: 17.3%
+Chicken Meat     | Outside Java | n=639 | Mean:  39045 | SD:  6620 | CV: 17.0%
+Garlic           | Java         | n=137 | Mean:  40102 | SD:  5623 | CV: 14.0%
+Rice             | Outside Java | n=639 | Mean:  16053 | SD:  1473 | CV:  9.2%
+Chicken Meat     | Java         | n=137 | Mean:  37111 | SD:  3154 | CV:  8.5%
+Rice             | Java         | n=137 | Mean:  15356 | SD:   731 | CV:  4.8%
+
+=== SPEARMAN CORRELATION ===
+                 Bird's Eye Chili
+Bird's Eye Chili             1.00
+Chicken Meat                 0.52
+Garlic                      -0.01
+Rice                         0.15
+                 Chicken Meat
+Bird's Eye Chili         0.52
+Chicken Meat             1.00
+Garlic                  -0.45
+Rice                     0.38
+                 Garlic  Rice
+Bird's Eye Chili  -0.01  0.15
+Chicken Meat      -0.45  0.38
+Garlic             1.00 -0.66
+Rice              -0.66  1.00
